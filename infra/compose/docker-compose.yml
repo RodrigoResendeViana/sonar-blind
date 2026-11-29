@@ -98,7 +98,7 @@ services:
   # métricas da EC2 (CPU, memória, disco) para o Prometheus
   node-exporter:
     <<: *padrao
-    image: prom/node-exporter:v1.12.1
+    image: prom/node-exporter:v1.13.1
     profiles: [producao]
     command: ["--path.rootfs=/host"]
     pid: host
