@@ -293,7 +293,7 @@ jobs:
       cancel-in-progress: false
     steps:
       - name: Credenciais temporárias pelo OIDC
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
           # o ARN fica em GitHub Secrets (mascarado nos logs); a variável antiga ainda vale como reserva
           role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE_ARN || vars.AWS_DEPLOY_ROLE_ARN }}
