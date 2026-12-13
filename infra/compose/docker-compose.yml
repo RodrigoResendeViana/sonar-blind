@@ -193,7 +193,7 @@ services:
 
   blackbox:
     <<: *padrao
-    image: prom/blackbox-exporter:v0.29.1
+    image: prom/blackbox-exporter:v0.30.0
     profiles: [producao]
     command: ["--config.file=/etc/blackbox/blackbox.yml"]
     volumes:
